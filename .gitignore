@@ -1,0 +1,4 @@
+# Local settings and secrets live in %LOCALAPPDATA%\ApolloWatchdog, never in this repo
+*.xml
+settings.json
+*.log
